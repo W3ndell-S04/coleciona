@@ -1,0 +1,10 @@
+{
+  "name": "Coleciona",
+  "description": "Gerenciador de coleções pessoais (Action Figures, Livros, Mangás e categorias personalizadas) com estatísticas, wishlist, gastos e scanner.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
